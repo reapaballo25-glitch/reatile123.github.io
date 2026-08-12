@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Ona ❤️</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        overflow: hidden;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #ff9fbd, #ffc7d9, #ff8fb3);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+    }
+
+    .card {
+        width: 88%;
+        max-width: 420px;
+        background: rgba(255, 255, 255, 0.88);
+        padding: 40px 25px;
+        border-radius: 30px;
+        text-align: center;
+        box-shadow: 0 15px 40px rgba(170, 40, 90, 0.25);
+        position: relative;
+        z-index: 10;
+        animation: appear 1.5s ease;
+    }
+
+    .heart {
+        font-size: 55px;
+        animation: heartbeat 1.4s infinite;
+        margin-bottom: 10px;
+    }
+
+    h1 {
+        color: #d6336c;
+        font-size: 28px;
+        margin: 10px 0 25px;
+    }
+
+    p {
+        color: #6b2945;
+        font-size: 18px;
+        line-height: 1.7;
+        margin: 15px 0;
+    }
+
+    .signature {
+        margin-top: 25px;
+        font-weight: bold;
+        color: #d6336c;
+        font-size: 19px;
+    }
+
+    .flower {
+        font-size: 28px;
+        margin-top: 15px;
+    }
+
+    .floating {
+        position: absolute;
+        font-size: 25px;
+        animation: float 7s linear infinite;
+        opacity: 0.8;
+    }
+
+    .one {
+        left: 10%;
+        animation-delay: 0s;
+    }
+
+    .two {
+        left: 30%;
+        animation-delay: 2s;
+    }
+
+    .three {
+        left: 55%;
+        animation-delay: 4s;
+    }
+
+    .four {
+        left: 80%;
+        animation-delay: 1s;
+    }
+
+    @keyframes float {
+        0% {
+            transform: translateY(110vh) rotate(0deg);
+            opacity: 0;
+        }
+
+        20% {
+            opacity: 1;
+        }
+
+        100% {
+            transform: translateY(-20vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+
+    @keyframes heartbeat {
+        0%, 100% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.2);
+        }
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+            transform: scale(0.8);
+        }
+
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="floating one">❤️</div>
+<div class="floating two">🌸</div>
+<div class="floating three">💕</div>
+<div class="floating four">🌷</div>
+
+<div class="card">
+
+    <div class="heart">❤️</div>
+
+    <h1>Hey Ona, my love 😌</h1>
+
+    <p>
+        I know lately we are not talking as enough
+        as we normally do, but I want you to know
+        that I love you much. 🥹
+    </p>
+
+    <div class="flower">🌸 🌷 🌸</div>
+
+    <p class="signature">
+        Much love from Rea. 😍❤️
+    </p>
+
+</div>
+
+</body>
+</html>
